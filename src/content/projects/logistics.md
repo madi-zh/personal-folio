@@ -1,5 +1,5 @@
 ---
-title: "Nexxiot - IoT Analytics Platform"
+title: "Logistics - IoT Analytics Platform"
 description: "Python microservices monorepo for AI-powered analytics and data intelligence features for an IoT logistics platform, plus Kubernetes infrastructure configuration."
 role: "Backend Developer"
 period: "April 2023 - November 2024"
@@ -28,7 +28,7 @@ order: 2
 
 ## Overview
 
-Nexxiot is an IoT logistics platform where I developed AI-powered analytics features using a Python microservices architecture. The system provides intelligent data analysis capabilities for logistics operations.
+This is an IoT logistics platform where I developed AI-powered analytics features using a Python microservices architecture. The system provides intelligent data analysis capabilities for logistics operations.
 
 ## Technical Highlights
 
