@@ -23,7 +23,7 @@ metrics:
   contribution: "62%"
   users: "30,000 MAUs"
 featured: true
-order: 3
+order: 4
 ---
 
 ## Overview
