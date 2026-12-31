@@ -1,11 +1,11 @@
 ---
 title: "Media - Music Streaming Platform"
 description: "Comprehensive music streaming service built with microservices architecture, consisting of 9 independent services for catalog management, user authentication, streaming, playlists, payments, and notifications."
-role: "Lead Backend Developer"
+role: "Tech Lead"
 period: "September 2023 - January 2024"
 highlights:
   - "Architected 9 independent microservices with event-driven RabbitMQ communication"
-  - "Led backend team with 2 junior developers, making architectural decisions"
+  - "Led 3 engineers (2 frontend, 1 backend) as Tech Lead, making architectural decisions"
   - "Built complete authentication system with JWT, LDAP integration, and multi-device session management"
   - "Implemented efficient audio streaming with range request support and MinIO object storage"
   - "Established comprehensive test suites with pytest-asyncio and GitLab CI pipelines"
@@ -29,15 +29,15 @@ order: 1
 
 ## Overview
 
-This is a comprehensive music streaming service that I led as the backend developer. The platform handles catalog management, user authentication, audio streaming, playlist management, payments, and notifications through a microservices architecture.
+This is a comprehensive music streaming service that I led as Tech Lead. The platform handles catalog management, user authentication, audio streaming, playlist management, payments, and notifications through a microservices architecture.
 
 ## Leadership Experience
 
-As Lead Backend Developer, I had several developers reporting directly to me. My responsibilities included:
+As Tech Lead, I led 3 engineers (2 frontend, 1 backend). My responsibilities included:
 
-- Planning work for the backend team
+- Planning the backend work
 - Making most architectural decisions for the project
-- Mentoring 2 junior developers through code reviews and pair programming sessions
+- Mentoring developers through code reviews and pair programming sessions
 
 **Key Leadership Lesson**: One developer initially ignored advice and preferred doing things their own way. I adapted my approach by sitting down to demonstrate the reasoning through practical examples. The key insight: show, don't just tell - practical demonstrations are more effective than verbal advice alone.
 
