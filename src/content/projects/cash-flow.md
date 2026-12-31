@@ -1,8 +1,8 @@
 ---
 title: "Cash Flow Planning App and MCP Server"
 description: "A cash flow planning app for companies, with an MCP server that lets Claude work in it under the signed-in user's own permissions."
-role: "Developer, with a collaborator"
-period: "Jul 2025 - Aug 2026"
+role: "Co-founder and Tech Lead, team of 2"
+period: "Jul 2025 - Aug 2026, now paused"
 highlights:
   - "Built the MCP server: 19 tools for plans, transactions, what-if scenarios, currency effects and exports"
   - "Passed each user's own role through OAuth sign-in, so Claude can do only what that person can do in the app"
@@ -25,7 +25,7 @@ order: 2
 
 ## Overview
 
-The app lets a company plan its cash, compare the plan with real bank transactions and test decisions before making them. I built it with a collaborator, who made much of the planning and runway interface. An AI app builder generated part of the early frontend. This page covers my part.
+The app was made for companies to plan their cash, compare the plan with real bank transactions and test decisions before making them. There were two of us. I was co-founder and tech lead, and the other person made much of the planning and runway interface. An AI app builder generated part of the early frontend. The project is paused, so this page is about what I built.
 
 ## Technical Highlights
 

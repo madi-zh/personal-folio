@@ -26,6 +26,18 @@ const roles = [
       'Modernized a procedural FastAPI backend with dependency injection, the repository pattern, and clean service layering',
     ],
   },
+  {
+    label: 'Co-founding a product',
+    context: 'Cash flow planning app and MCP server',
+    href: '/projects/cash-flow',
+    period: 'Jul 2025 - Aug 2026, now paused',
+    wide: true,
+    points: [
+      'Co-founder and tech lead of a cash flow planning app for companies, built by a team of two',
+      'Built the Python backend and the MCP server that lets Claude work in the app under each user\'s own permissions',
+      'Added shared workspaces, role-based access and multi-currency reporting',
+    ],
+  },
 ]
 ---
 
@@ -41,7 +53,7 @@ const roles = [
       {roles.map((role) => {
         const external = role.href.startsWith('http')
         return (
-          <div class="group p-6 bg-surface border border-border rounded-lg hover:border-accent/50 transition-all duration-200 space-y-4">
+          <div class:list={['group p-6 bg-surface border border-border rounded-lg hover:border-accent/50 transition-all duration-200 space-y-4', role.wide && 'md:col-span-2']}>
             <div>
               <h3 class="text-lg font-semibold text-text-primary group-hover:text-accent transition-colors">{role.label}</h3>
               <p class="text-sm mt-1">
