@@ -20,11 +20,10 @@ tech:
   - "Docker"
   - "GitLab CI"
 metrics:
-  commits: "653"
   contribution: "62%"
   users: "30,000 MAUs"
 featured: true
-order: 1
+order: 3
 ---
 
 ## Overview
@@ -60,10 +59,3 @@ Implemented efficient audio streaming with range request support, MinIO object s
 
 ### Quality & Testing
 Established comprehensive test suites with pytest-asyncio, GitLab CI pipelines with automated linting, SonarQube integration, and Grafana + Loki monitoring.
-
-## Contribution Breakdown
-
-- User Management: 236 commits
-- Playlists Service: 148 commits
-- Catalog Service: 84 commits
-- Streaming Service: 47 commits

@@ -1,0 +1,57 @@
+---
+const habits = [
+  {
+    title: 'Agree before building',
+    text: 'Each piece of work gets a written intent, spec and plan. I approve them before an agent writes any code, and I split plans that are too big to review.',
+  },
+  {
+    title: 'Review as its own step',
+    text: 'A separate review pass checks each change. Its findings are fixed before the work moves on.',
+  },
+  {
+    title: 'Check in the real app',
+    text: 'Agents open the app in a browser, reproduce the bug and confirm the fix there, not only in unit tests.',
+  },
+]
+
+const sideWork = [
+  {
+    name: 'Mantle theme for Zed',
+    href: 'https://zed.dev/extensions/mantle-theme',
+    text: "an editor theme published in Zed's official extension registry",
+  },
+  {
+    name: 'togo',
+    href: 'https://github.com/madi-zh/togo',
+    text: 'a Go API on the standard library, written by hand without coding agents',
+  },
+]
+---
+
+<section id="practice" class="py-24">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-2xl font-bold text-text-primary mb-8 flex items-center gap-4">
+      <span class="text-accent font-mono text-lg">05.</span>
+      How I Work with AI
+      <span class="h-px bg-border flex-1 max-w-xs"></span>
+    </h2>
+
+    <dl class="grid md:grid-cols-3 gap-x-12 gap-y-8">
+      {habits.map((habit) => (
+        <div>
+          <dt class="font-medium text-text-primary">{habit.title}</dt>
+          <dd class="mt-2 text-text-secondary leading-relaxed">{habit.text}</dd>
+        </div>
+      ))}
+    </dl>
+
+    <h3 class="font-medium text-text-primary mt-12 mb-4">Open source and learning</h3>
+    <ul class="space-y-2">
+      {sideWork.map((item) => (
+        <li class="text-text-secondary">
+          <a href={item.href} target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">{item.name}</a>, {item.text}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

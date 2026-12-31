@@ -1,49 +1,41 @@
 ---
-title: "BudgetFlow - Personal Finance API"
-description: "A production-ready REST API for personal finance tracking built in Rust, showcasing backend development best practices with secure authentication and comprehensive testing."
+title: "BudgetFlow - Shared Family Budget"
+description: "A shared household budget with a Rust API, a React app and live updates between family members, where every access rule is enforced on the server."
 role: "Solo Developer"
-period: "2024"
+period: "2026"
 highlights:
-  - "Built complete JWT authentication with refresh token rotation and secure session management"
-  - "Designed normalized database schema with 7 migrations and PostgreSQL triggers for data integrity"
-  - "Implemented Argon2id password hashing and SHA-256 token storage (raw tokens never persisted)"
-  - "Created layered architecture with separate DTOs ensuring sensitive data never exposed in responses"
-  - "Wrote comprehensive test suite covering authentication flows and edge cases"
+  - "Replaced Supabase with my own Rust API, which enforces every access rule on the server"
+  - "Cut the first load from 356 KB to 209 KB by moving from Next.js to Vite"
+  - "Built Google sign-in and one-hour invite links, storing only a hash of each link"
+  - "Tested the API against a real Postgres and the whole app in a phone-sized browser"
+  - "Shipped the API as a 14 MB container image on Cloud Run"
 tech:
   - "Rust"
-  - "Actix-web"
-  - "PostgreSQL"
+  - "Axum"
   - "SQLx"
-  - "JWT"
-  - "Tokio"
-metrics:
-  impact: "Production-ready"
+  - "PostgreSQL"
+  - "React"
+  - "TypeScript"
+  - "Cloud Run"
+  - "Vercel"
 featured: true
 order: 4
 ---
 
 ## Overview
 
-BudgetFlow is a personal finance tracking API I built to learn Rust while applying backend development best practices. The project demonstrates secure authentication, proper database design, and comprehensive testing.
+BudgetFlow lets a household plan its month, tick off what is paid and compare the plan with what was really spent. I first built it to learn Rust. The current version is a rewrite, built with Claude Code.
 
 ## Technical Highlights
 
-### Async Programming
-Built non-blocking services with Tokio runtime and async/await patterns for high performance.
+### Moving off Supabase
+The first version of this app kept its access rules in Supabase. I replaced it with a Rust API over Postgres, so the rules live in one place and can be tested directly.
 
-### Authentication System
-Complete JWT authentication with access tokens, refresh token rotation, and secure session management.
+### Two people, one budget
+Every change to a household takes a lock on it, so two people starting a new month at the same moment fill it only once. Edits show at once and roll back with a message if the save fails.
 
-### Database Design
-Normalized schema with 7 migrations, optimized indexing, and PostgreSQL triggers for data integrity.
+### Live updates on a free database
+An open app asks for changes every 2 seconds and stops after 5 minutes without use, so a forgotten tab does not keep the database awake.
 
-### Security Implementation
-- Argon2id password hashing
-- SHA-256 token storage (raw tokens never persisted)
-- Parameterized queries to prevent SQL injection
-
-### Code Architecture
-Layered architecture with separate DTOs for requests/responses, ensuring sensitive data is never exposed in API responses.
-
-### Testing
-Comprehensive test suite covering authentication flows, token validation, and edge cases using cargo test framework.
+### Private by default
+People see only their own household. What someone records on their own categories stays with them, and everyone else sees the total. A security review found one case where a corrected amount could reach the next payer, and I fixed it.

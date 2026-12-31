@@ -2,13 +2,14 @@
 title: "Portfolio Assistant - RAG Chatbot"
 description: "A RAG-powered chatbot backend that answers questions about my professional portfolio using semantic retrieval, vector search, and streaming responses."
 role: "Solo Developer"
-period: "2024 - Present"
+period: "Jan 2026 - Present"
 highlights:
+  - "Scores 87% on expected facts across 30 test questions"
   - "Implemented complete RAG pipeline with semantic chunking, vector indexing, and relevance-threshold retrieval"
   - "Built REST API with JSON and streaming SSE endpoints, rate limiting, and CORS middleware"
   - "Deployed on Cloud Run with Docker containerization and automated deployment scripts"
   - "Created knowledge indexing tool with configurable chunking and MD5-based deduplication"
-  - "Achieved 87% fact accuracy through RAG optimization (up from 27%)"
+  - "Tests cover facts, grounding and prompt injection"
 tech:
   - "Python"
   - "FastAPI"
@@ -20,7 +21,7 @@ tech:
 metrics:
   impact: "87% accuracy"
 featured: true
-order: 5
+order: 2
 ---
 
 ## Overview
@@ -42,4 +43,7 @@ Docker containerization with Cloud Run deployment, including health checks and a
 Custom indexing tool with configurable chunking, dry-run mode, and MD5-based deduplication for efficient updates.
 
 ### Accuracy Improvements
-Through iterative RAG optimization, improved fact accuracy from 27% to 87%, ensuring reliable responses about my professional background.
+I add plain-language prefixes to each chunk of notes before indexing it, so that questions match the right notes more often. The latest run scores 87% on expected facts across 30 test questions.
+
+### Testing the tests
+The grounding check was failing correct answers. It compared them with fixed sample text instead of the notes the assistant had really retrieved, so I fixed the check and left the assistant alone.

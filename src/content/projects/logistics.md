@@ -5,6 +5,7 @@ role: "Backend Developer"
 period: "April 2023 - November 2024"
 highlights:
   - "Built LangGraph-based multi-agent AI system with supervisor routing and SQL generation"
+  - "Built a custom read-only MCP server, so the agents could query CockroachDB but never change it"
   - "Designed gRPC-based microservices with async communication and Protocol Buffer schemas"
   - "Implemented multi-issuer OIDC/JWT authentication with tenant-based access control"
   - "Architected Alembic migration system with normalized schemas for multi-tenant data isolation"
@@ -13,6 +14,7 @@ tech:
   - "Python"
   - "LangChain"
   - "LangGraph"
+  - "MCP"
   - "gRPC"
   - "CockroachDB"
   - "AWS Bedrock"
@@ -20,10 +22,9 @@ tech:
   - "Docker"
   - "GitLab CI"
 metrics:
-  commits: "201"
   contribution: "53%"
 featured: true
-order: 2
+order: 1
 ---
 
 ## Overview
@@ -34,6 +35,9 @@ This is an IoT logistics platform where I developed AI-powered analytics feature
 
 ### Multi-Agent AI System
 Built LangGraph-based agent orchestration system with supervisor routing, SQL generation, and report generation capabilities using AWS Bedrock (Claude 3.5 Sonnet).
+
+### MCP Server
+Built a custom MCP server that gives the agents read-only access to CockroachDB.
 
 ### Microservices Architecture
 Designed and implemented gRPC-based microservices with async communication, Protocol Buffer schemas, and gateway API layer.

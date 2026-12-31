@@ -1,0 +1,42 @@
+---
+const certifications = [
+  { name: 'Claude Certified Architect, Professional', from: 'Anthropic', year: '2026' },
+  { name: 'Claude Certified Architect, Foundations', from: 'Anthropic', year: '2026' },
+]
+
+const degrees = [
+  { name: 'MSc Computing Science', from: 'University of Alberta', year: '2017 - 2020' },
+  { name: 'BSc Computer Science', from: 'Nazarbayev University', year: '2013 - 2017' },
+]
+
+const groups = [
+  { title: 'Certifications', items: certifications },
+  { title: 'Education', items: degrees },
+]
+---
+
+<section id="education" class="py-24">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-2xl font-bold text-text-primary mb-12 flex items-center gap-4">
+      <span class="text-accent font-mono text-lg">06.</span>
+      Certifications & Education
+      <span class="h-px bg-border flex-1 max-w-xs"></span>
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-12">
+      {groups.map((group) => (
+        <div>
+          <h3 class="font-medium text-text-primary mb-4">{group.title}</h3>
+          <ul class="space-y-4">
+            {group.items.map((item) => (
+              <li>
+                <p class="text-text-primary">{item.name}</p>
+                <p class="text-sm text-text-secondary mt-1">{item.from} · <span class="font-mono">{item.year}</span></p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

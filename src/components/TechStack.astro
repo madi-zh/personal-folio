@@ -43,9 +43,20 @@ const categories: Category[] = [
     ],
   },
 ];
+
+const aiSkills = ['RAG', 'MCP servers', 'Multi-agent systems', 'LangGraph', 'LangSmith', 'LLM evaluation'];
+const alsoUsed = ['TypeScript', 'Django', 'MongoDB', 'RabbitMQ'];
 ---
 
 <div class="space-y-6">
+  <div>
+    <p class="text-xs font-medium text-text-secondary mb-3 uppercase tracking-wider">AI engineering</p>
+    <ul class="flex flex-wrap gap-2">
+      {aiSkills.map((skill) => (
+        <li class="text-xs px-2 py-1 bg-surface text-text-secondary rounded border border-border">{skill}</li>
+      ))}
+    </ul>
+  </div>
   {categories.map((category) => (
     <div>
       <p class="text-xs font-medium text-text-secondary mb-3 uppercase tracking-wider">
@@ -69,4 +80,12 @@ const categories: Category[] = [
       </div>
     </div>
   ))}
+  <div>
+    <p class="text-xs font-medium text-text-secondary mb-3 uppercase tracking-wider">Also used</p>
+    <ul class="flex flex-wrap gap-2">
+      {alsoUsed.map((skill) => (
+        <li class="text-xs px-2 py-1 bg-surface text-text-secondary rounded border border-border">{skill}</li>
+      ))}
+    </ul>
+  </div>
 </div>

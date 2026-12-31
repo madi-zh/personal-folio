@@ -18,11 +18,8 @@ tech:
   - "jQuery"
   - "GitHub Actions"
   - "Cypress"
-metrics:
-  commits: "276"
-  impact: "+13,238 lines"
 featured: true
-order: 3
+order: 5
 ---
 
 ## Overview
