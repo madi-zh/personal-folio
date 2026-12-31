@@ -1,4 +1,6 @@
 ---
+import AssistantTrace from './AssistantTrace'
+
 const socialLinks = [
   {
     href: 'https://github.com/madi-zh',
@@ -16,24 +18,19 @@ const socialLinks = [
     icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
   },
 ]
+
+const results = [
+  { label: 'Insurance document processing', change: '20 minutes, now 12 to 14' },
+  { label: 'Core API response time', change: 'About 1 second, now under 150 ms' },
+  { label: 'Fact accuracy of the assistant above', change: '87% across 30 test questions' },
+]
 ---
 
-<section class="min-h-screen flex items-center justify-center pt-16">
-  <div class="max-w-5xl mx-auto px-6 py-20">
-    <div class="space-y-6">
-      <p class="text-accent font-medium">Hi, my name is</p>
-      <h1 class="text-5xl md:text-7xl font-bold text-text-primary">
-        Madi Zhanbyrtayev
-      </h1>
-      <h2 class="text-3xl md:text-5xl font-bold text-text-secondary">
-        I build robust backend systems & AI solutions.
-      </h2>
-      <p class="max-w-xl text-text-secondary text-lg leading-relaxed">
-        Senior Software Engineer with 6+ years of experience in backend development,
-        cloud infrastructure, and machine learning. I design scalable architectures
-        and lead teams to deliver impactful solutions.
-      </p>
-      <div class="flex items-center gap-4 pt-4">
+<section class="pt-28 sm:pt-32 pb-16">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="flex flex-wrap items-center justify-between gap-x-6">
+      <h1 class="text-lg font-semibold text-text-primary">Madi Zhanbyrtayev</h1>
+      <div class="flex items-center gap-1 -ml-2 sm:ml-0">
         {socialLinks.map((link) => (
           <a
             href={link.href}
@@ -47,5 +44,25 @@ const socialLinks = [
         ))}
       </div>
     </div>
+
+    <p class="mt-4 text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-text-primary text-balance">
+      I take AI systems from client problem to production.
+    </p>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-text-secondary">
+      Senior Software Engineer and Claude Certified Architect, Professional.
+      At Provectus I own the backend of an AI insurance platform, and I've led
+      4 developers while working directly with the client.
+    </p>
+
+    <AssistantTrace client:load />
+
+    <dl class="mt-10 grid gap-x-10 gap-y-6 sm:grid-cols-3">
+      {results.map((result) => (
+        <div>
+          <dt class="text-sm text-text-secondary">{result.label}</dt>
+          <dd class="mt-1 font-semibold text-text-primary">{result.change}</dd>
+        </div>
+      ))}
+    </dl>
   </div>
 </section>

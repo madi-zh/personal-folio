@@ -8,7 +8,7 @@ highlights:
   - "Built REST API with JSON and streaming SSE endpoints, rate limiting, and CORS middleware"
   - "Deployed on Cloud Run with Docker containerization and automated deployment scripts"
   - "Created knowledge indexing tool with configurable chunking and MD5-based deduplication"
-  - "Achieved 88% fact accuracy through RAG optimization (up from 27%)"
+  - "Achieved 87% fact accuracy through RAG optimization (up from 27%)"
 tech:
   - "Python"
   - "FastAPI"
@@ -18,7 +18,7 @@ tech:
   - "Docker"
   - "Cloud Run"
 metrics:
-  impact: "88% accuracy"
+  impact: "87% accuracy"
 featured: true
 order: 5
 ---
@@ -42,4 +42,4 @@ Docker containerization with Cloud Run deployment, including health checks and a
 Custom indexing tool with configurable chunking, dry-run mode, and MD5-based deduplication for efficient updates.
 
 ### Accuracy Improvements
-Through iterative RAG optimization, improved fact accuracy from 27% to 88%, ensuring reliable responses about my professional background.
+Through iterative RAG optimization, improved fact accuracy from 27% to 87%, ensuring reliable responses about my professional background.

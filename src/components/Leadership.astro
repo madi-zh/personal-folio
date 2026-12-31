@@ -41,9 +41,9 @@ const roles = [
       {roles.map((role) => {
         const external = role.href.startsWith('http')
         return (
-          <div class="p-6 bg-surface border border-border rounded-lg space-y-4">
+          <div class="group p-6 bg-surface border border-border rounded-lg hover:border-accent/50 transition-all duration-200 space-y-4">
             <div>
-              <h3 class="text-lg font-semibold text-text-primary">{role.label}</h3>
+              <h3 class="text-lg font-semibold text-text-primary group-hover:text-accent transition-colors">{role.label}</h3>
               <p class="text-sm mt-1">
                 <a
                   href={role.href}

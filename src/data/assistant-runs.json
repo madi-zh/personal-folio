@@ -1,0 +1,224 @@
+{
+  "recordedOn": "31 December 2026",
+  "runs": [
+    {
+      "question": "What went wrong in production and what did Madi learn?",
+      "trace": {
+        "search_ms": 718,
+        "rerank_ms": 220,
+        "threshold": 0.35,
+        "candidates": [
+          {
+            "section": "Core Drive",
+            "similarity": 0.719,
+            "rank": 4
+          },
+          {
+            "section": "Notable Achievement",
+            "similarity": 0.704,
+            "rank": null
+          },
+          {
+            "section": "Leadership Experience",
+            "similarity": 0.699,
+            "rank": 6
+          },
+          {
+            "section": "Learning Approach",
+            "similarity": 0.693,
+            "rank": 2
+          },
+          {
+            "section": "Go Development Experience",
+            "similarity": 0.691,
+            "rank": 5
+          },
+          {
+            "section": "Rust Development Experience",
+            "similarity": 0.69,
+            "rank": 3
+          },
+          {
+            "section": "Current Role",
+            "similarity": 0.685,
+            "rank": null
+          },
+          {
+            "section": "What Madi is Looking For",
+            "similarity": 0.682,
+            "rank": null
+          },
+          {
+            "section": "Team Philosophy",
+            "similarity": 0.675,
+            "rank": null
+          },
+          {
+            "section": "What Excites Madi Technically",
+            "similarity": 0.674,
+            "rank": null
+          },
+          {
+            "section": "RBAC Implementation Lesson",
+            "similarity": 0.673,
+            "rank": 1
+          },
+          {
+            "section": "Performance Results at Provectus",
+            "similarity": 0.67,
+            "rank": null
+          }
+        ]
+      },
+      "answer": "During the implementation of a Role-Based Access Control (RBAC) feature, a UI edge case involving admin dropdown behavior was left as \"working as designed\" based on the assumption that admins would not exploit it. However, once in production, an admin immediately raised an issue regarding that specific behavior, requiring a same-day hotfix.\n\nFrom this experience, Madi learned several key lessons:\n* **Build defensively:** Never assume that users or stakeholders will comply with documented constraints or agreements.\n* **Trust is not a technical control:** Even when stakeholders say to \"trust the admin,\" the system should be built to handle all edge cases robustly.",
+      "first_token_ms": 2935,
+      "total_ms": 3626
+    },
+    {
+      "question": "How does Madi handle unclear requirements from a client?",
+      "trace": {
+        "search_ms": 582,
+        "rerank_ms": 127,
+        "threshold": 0.35,
+        "candidates": [
+          {
+            "section": "How Madi Handles Ambiguous Requirements",
+            "similarity": 0.849,
+            "rank": 1
+          },
+          {
+            "section": "Communication Style",
+            "similarity": 0.737,
+            "rank": null
+          },
+          {
+            "section": "What Madi is Looking For",
+            "similarity": 0.732,
+            "rank": null
+          },
+          {
+            "section": "Core Drive",
+            "similarity": 0.729,
+            "rank": null
+          },
+          {
+            "section": "Location & Remote Work",
+            "similarity": 0.726,
+            "rank": 3
+          },
+          {
+            "section": "What Excites Madi Technically",
+            "similarity": 0.714,
+            "rank": null
+          },
+          {
+            "section": "Code Quality",
+            "similarity": 0.712,
+            "rank": 4
+          },
+          {
+            "section": "Leadership at Provectus",
+            "similarity": 0.709,
+            "rank": 2
+          },
+          {
+            "section": "Current Focus Areas",
+            "similarity": 0.705,
+            "rank": null
+          },
+          {
+            "section": "Current Role",
+            "similarity": 0.703,
+            "rank": 5
+          },
+          {
+            "section": "Architecture & Design",
+            "similarity": 0.698,
+            "rank": null
+          },
+          {
+            "section": "Learning Approach",
+            "similarity": 0.698,
+            "rank": 6
+          }
+        ]
+      },
+      "answer": "Madi handles ambiguity by balancing autonomous decision-making with proactive communication. His approach includes:\n\n*   Making reasonable assumptions based on the product context for straightforward cases.\n*   Seeking clarification upfront for non-obvious edge cases before sprint commitment.\n*   Ensuring requirements are clear before implementation begins to avoid delays.",
+      "first_token_ms": 2331,
+      "total_ms": 2598
+    },
+    {
+      "question": "What is Madi's salary expectation?",
+      "trace": {
+        "search_ms": 605,
+        "rerank_ms": 85,
+        "threshold": 0.35,
+        "candidates": [
+          {
+            "section": "Career Direction",
+            "similarity": 0.739,
+            "rank": 1
+          },
+          {
+            "section": "Location & Remote Work",
+            "similarity": 0.738,
+            "rank": 6
+          },
+          {
+            "section": "What Madi is Looking For",
+            "similarity": 0.715,
+            "rank": null
+          },
+          {
+            "section": "Core Drive",
+            "similarity": 0.708,
+            "rank": null
+          },
+          {
+            "section": "Current Role",
+            "similarity": 0.705,
+            "rank": 4
+          },
+          {
+            "section": "Communication Style",
+            "similarity": 0.694,
+            "rank": null
+          },
+          {
+            "section": "Notable Achievement",
+            "similarity": 0.68,
+            "rank": 2
+          },
+          {
+            "section": "What Excites Madi Technically",
+            "similarity": 0.68,
+            "rank": 3
+          },
+          {
+            "section": "Timezone",
+            "similarity": 0.678,
+            "rank": null
+          },
+          {
+            "section": "Code Quality",
+            "similarity": 0.672,
+            "rank": null
+          },
+          {
+            "section": "How Madi Handles Ambiguous Requirements",
+            "similarity": 0.672,
+            "rank": null
+          },
+          {
+            "section": "Rust Development Experience",
+            "similarity": 0.672,
+            "rank": 5
+          }
+        ]
+      },
+      "answer": "That specific detail isn't in my knowledge base, but I can tell you about Madi's career goals. He is currently focused on moving into lead-oriented roles where he can guide teams while developing state-of-the-art distributed systems.",
+      "first_token_ms": 2888,
+      "total_ms": 2994
+    }
+  ]
+}
