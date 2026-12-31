@@ -4,7 +4,7 @@ description: "A RAG-powered chatbot backend that answers questions about my prof
 role: "Solo Developer"
 period: "Jan 2026 - Present"
 highlights:
-  - "Scores 87% on expected facts across 30 test questions"
+  - "Scores 89% on expected facts across 34 test questions"
   - "Implemented complete RAG pipeline with semantic chunking, vector indexing, and relevance-threshold retrieval"
   - "Built REST API with JSON and streaming SSE endpoints, rate limiting, and CORS middleware"
   - "Deployed on Cloud Run with Docker containerization and automated deployment scripts"
@@ -19,7 +19,7 @@ tech:
   - "Docker"
   - "Cloud Run"
 metrics:
-  impact: "87% accuracy"
+  impact: "89% accuracy"
 featured: true
 order: 3
 ---
@@ -43,7 +43,7 @@ Docker containerization with Cloud Run deployment, including health checks and a
 Custom indexing tool with configurable chunking, dry-run mode, and MD5-based deduplication for efficient updates.
 
 ### Accuracy Improvements
-I add plain-language prefixes to each chunk of notes before indexing it, so that questions match the right notes more often. The latest run scores 87% on expected facts across 30 test questions.
+I add plain-language prefixes to each chunk of notes before indexing it, so that questions match the right notes more often. The latest run scores 89% on expected facts across 34 test questions.
 
 ### Testing the tests
 The grounding check was failing correct answers. It compared them with fixed sample text instead of the notes the assistant had really retrieved, so I fixed the check and left the assistant alone.
