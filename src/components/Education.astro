@@ -1,7 +1,23 @@
 ---
 const certifications = [
-  { name: 'Claude Certified Architect, Professional', from: 'Anthropic', year: '2026' },
-  { name: 'Claude Certified Architect, Foundations', from: 'Anthropic', year: '2026' },
+  {
+    name: 'Claude Certified Developer, Professional',
+    from: 'Anthropic',
+    year: 'Dec 2026',
+    href: 'https://www.credly.com/badges/f606893e-5ada-4759-ab1c-1396ecbeaf0d',
+  },
+  {
+    name: 'Claude Certified Architect, Professional',
+    from: 'Anthropic',
+    year: 'Sep 2026',
+    href: 'https://www.credly.com/badges/1d50191e-d390-4c52-a7fa-c2b9a231d377',
+  },
+  {
+    name: 'Claude Certified Architect, Foundations',
+    from: 'Anthropic',
+    year: 'Aug 2026',
+    href: 'https://www.credly.com/badges/24d939e2-8154-4f3b-8f60-adcb684404e4',
+  },
 ]
 
 const degrees = [
@@ -10,7 +26,11 @@ const degrees = [
 ]
 
 const groups = [
-  { title: 'Certifications', items: certifications },
+  {
+    title: 'Certifications',
+    items: certifications,
+    link: { label: 'Verify on Credly', href: 'https://www.credly.com/users/madi-zhanbyrtayev' },
+  },
   { title: 'Education', items: degrees },
 ]
 ---
@@ -30,11 +50,18 @@ const groups = [
           <ul class="space-y-4">
             {group.items.map((item) => (
               <li>
-                <p class="text-text-primary">{item.name}</p>
+                {item.href ? (
+                  <a href={item.href} target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">{item.name}</a>
+                ) : (
+                  <p class="text-text-primary">{item.name}</p>
+                )}
                 <p class="text-sm text-text-secondary mt-1">{item.from} · <span class="font-mono">{item.year}</span></p>
               </li>
             ))}
           </ul>
+          {group.link && (
+            <a href={group.link.href} target="_blank" rel="noopener noreferrer" class="inline-block text-sm text-accent hover:underline mt-4">{group.link.label}</a>
+          )}
         </div>
       ))}
     </div>
