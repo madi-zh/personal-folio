@@ -1,5 +1,5 @@
 ---
-title: "Beel - Music Streaming Platform"
+title: "Media - Music Streaming Platform"
 description: "Comprehensive music streaming service built with microservices architecture, consisting of 9 independent services for catalog management, user authentication, streaming, playlists, payments, and notifications."
 role: "Lead Backend Developer"
 period: "September 2023 - January 2024"
@@ -29,7 +29,7 @@ order: 1
 
 ## Overview
 
-Beel is a comprehensive music streaming service that I led as the backend developer. The platform handles catalog management, user authentication, audio streaming, playlist management, payments, and notifications through a microservices architecture.
+This is a comprehensive music streaming service that I led as the backend developer. The platform handles catalog management, user authentication, audio streaming, playlist management, payments, and notifications through a microservices architecture.
 
 ## Leadership Experience
 

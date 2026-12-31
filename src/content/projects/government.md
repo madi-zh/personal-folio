@@ -1,5 +1,5 @@
 ---
-title: "Natural England - Government Publications Platform"
+title: "Government - Publications Platform"
 description: "A public-facing publications catalogue and content management system for a UK government agency, enabling staff to manage and publish environmental research, reports, and evidence-based documentation."
 role: "Backend Developer"
 period: "May 2023 - August 2023"
@@ -27,7 +27,7 @@ order: 3
 
 ## Overview
 
-Natural England is a public-facing publications catalogue and content management system for a UK government agency. The platform enables staff to manage and publish environmental research, reports, and evidence-based documentation.
+This is a public-facing publications catalogue and content management system for a UK government agency. The platform enables staff to manage and publish environmental research, reports, and evidence-based documentation.
 
 ## Technical Highlights
 
