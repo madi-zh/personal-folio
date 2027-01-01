@@ -2,7 +2,7 @@
 title: "Cash Flow Planning App and MCP Server"
 description: "A cash flow planning app for companies, with an MCP server that lets Claude work in it under the signed-in user's own permissions."
 role: "Co-founder and Tech Lead, team of 2"
-period: "Jul 2025 - Aug 2026, now paused"
+period: "Jul 2025 - Oct 2026, now paused"
 highlights:
   - "Built the MCP server: 19 tools for plans, transactions, what-if scenarios, currency effects and exports"
   - "Passed each user's own role through OAuth sign-in, so Claude can do only what that person can do in the app"
